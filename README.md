@@ -1,2 +1,5 @@
-# codeaibc-agha369-marriage-hall
-marriage-hall by Muhammad Masna
+# marriage-hall
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/marriage-hall/
